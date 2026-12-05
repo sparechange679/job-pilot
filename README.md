@@ -2,6 +2,12 @@
 
 JobPilot is an AI-powered job hunting assistant for developers. It helps users create a profile, upload a resume, discover relevant jobs, score them against their skills, and research companies before applying.
 
+## Live preview
+
+[Try JobPilot](https://job-pilot-gamma-sooty.vercel.app/)
+
+![JobPilot project preview](Screenshot.png)
+
 ## What it does
 
 - Tracks a user's profile and resume data
